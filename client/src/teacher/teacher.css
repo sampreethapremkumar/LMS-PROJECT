@@ -1,0 +1,318 @@
+/* Teacher-specific styles that extend global.css */
+
+/* Teacher Dashboard */
+.teacher-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.performance-metrics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.performance-score-item {
+  margin-bottom: 16px;
+}
+
+.performance-score-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.performance-score-label {
+  font-size: 14px;
+  color: #374151;
+}
+
+.performance-score-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.incentive-eligibility {
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.incentive-eligible {
+  background: #f0fdf4;
+  border: 2px solid #bbf7d0;
+}
+
+.incentive-not-eligible {
+  background: #fef2f2;
+  border: 2px solid #fecaca;
+}
+
+.incentive-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.incentive-status {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.incentive-message {
+  font-size: 14px;
+}
+
+.quick-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.quick-action-btn {
+  padding: 16px;
+  font-size: 16px;
+}
+
+/* Course Management */
+.course-status-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.course-status-draft {
+  background: #f8fafc;
+  color: #64748b;
+}
+
+.course-status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.course-status-approved {
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.course-status-published {
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.course-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.course-title {
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.course-description {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 4px;
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.course-code {
+  background: #f3f4f6;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.course-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.course-action-btn {
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.empty-state {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.empty-state-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.empty-state-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.empty-state-message {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Create Course Form */
+.lms-components-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.lms-component-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  margin: 4px 0;
+  border-radius: 6px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lms-component-item:hover {
+  background: #f1f5f9;
+}
+
+.lms-component-selected {
+  background: #eff6ff;
+  border-color: #2563eb;
+}
+
+.lms-component-checkbox {
+  display: none;
+}
+
+.lms-component-check {
+  font-size: 14px;
+  color: #2563eb;
+}
+
+.lms-component-label {
+  font-size: 14px;
+  color: #374151;
+}
+
+.selected-components {
+  margin-top: 12px;
+}
+
+.selected-components-label {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.selected-component-tag {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.component-remove-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.innovation-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #374151;
+}
+
+.innovation-note {
+  margin-top: 8px;
+  padding: 12px;
+  background: #faf5ff;
+  border: 1px solid #e9d5ff;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #6b21a8;
+}
+
+/* Success State */
+.success-state {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.success-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  color: #22c55e;
+}
+
+.success-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.success-message {
+  font-size: 16px;
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+.success-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .teacher-stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .performance-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .quick-actions-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .lms-components-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .course-actions {
+    flex-direction: column;
+  }
+  
+  .success-actions {
+    flex-direction: column;
+  }
+}

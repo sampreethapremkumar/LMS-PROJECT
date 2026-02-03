@@ -1,0 +1,537 @@
+/* Admin-specific styles that extend global.css */
+
+/* Dashboard specific */
+.dashboard-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.dashboard-secondary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* Faculty Department Chart */
+.faculty-dept-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.faculty-dept-item:last-child {
+  border-bottom: none;
+}
+
+.faculty-dept-name {
+  font-size: 14px;
+  color: #374151;
+  font-weight: 500;
+}
+
+.faculty-dept-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  margin-left: 16px;
+}
+
+.faculty-dept-count {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  min-width: 30px;
+  text-align: right;
+}
+
+/* Innovation Requests */
+.innovation-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.innovation-stat-card {
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.innovation-stat-pending {
+  background: #fef3c7;
+  border: 1px solid #fde68a;
+}
+
+.innovation-stat-approved {
+  background: #dcfce7;
+  border: 1px solid #bbf7d0;
+}
+
+.innovation-stat-number {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.innovation-stat-pending .innovation-stat-number {
+  color: #92400e;
+}
+
+.innovation-stat-approved .innovation-stat-number {
+  color: #166534;
+}
+
+.innovation-stat-label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.innovation-stat-pending .innovation-stat-label {
+  color: #92400e;
+}
+
+.innovation-stat-approved .innovation-stat-label {
+  color: #166534;
+}
+
+/* Table Enhancements */
+.table-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.table-action-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.table-action-edit {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.table-action-edit:hover {
+  background: #dbeafe;
+}
+
+.table-action-delete {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+.table-action-delete:hover {
+  background: #fee2e2;
+}
+
+.table-action-publish {
+  background: #f0fdf4;
+  color: #22c55e;
+}
+
+.table-action-publish:hover {
+  background: #dcfce7;
+}
+
+/* Course Card */
+.course-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.course-title {
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.course-enrollment {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.course-code {
+  background: #f3f4f6;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.course-faculty {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.course-faculty-name {
+  font-weight: 500;
+}
+
+.course-faculty-email {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Appraisal Card */
+.appraisal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.appraisal-faculty-info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.appraisal-faculty-info p {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+.appraisal-score {
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.appraisal-score-number {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.appraisal-score-grade {
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.appraisal-criteria {
+  margin-bottom: 16px;
+}
+
+.appraisal-criteria h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+.appraisal-criterion {
+  margin-bottom: 8px;
+}
+
+.appraisal-criterion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.appraisal-criterion-name {
+  font-size: 13px;
+  color: #374151;
+  text-transform: capitalize;
+}
+
+.appraisal-criterion-score {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.appraisal-criterion-bar {
+  width: 100%;
+  height: 6px;
+  background-color: #f3f4f6;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.appraisal-criterion-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.appraisal-incentive {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid;
+}
+
+.appraisal-incentive-eligible {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.appraisal-incentive-not-eligible {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.appraisal-incentive-eligible .appraisal-incentive-title {
+  color: #166534;
+}
+
+.appraisal-incentive-not-eligible .appraisal-incentive-title {
+  color: #991b1b;
+}
+
+.appraisal-incentive-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.appraisal-incentive-amount {
+  font-size: 12px;
+}
+
+.appraisal-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Import Users */
+.import-upload-area {
+  border: 2px dashed #d1d5db;
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+  background: #f9fafb;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.import-upload-area:hover {
+  border-color: #9ca3af;
+  background: #f3f4f6;
+}
+
+.import-upload-area.drag-active {
+  border-color: #2563eb;
+  background: #f0f9ff;
+}
+
+.import-upload-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.import-upload-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.import-upload-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+.import-upload-note {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.import-file-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background: #f0f9ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+.import-file-details {
+  flex: 1;
+}
+
+.import-file-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e40af;
+}
+
+.import-file-size {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.import-upload-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.import-instructions h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 12px;
+  margin-top: 20px;
+}
+
+.import-instructions ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.import-instructions li {
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+.import-result {
+  margin-top: 24px;
+}
+
+.import-result-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid;
+}
+
+.import-result-success {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.import-result-error {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.import-result-icon {
+  font-size: 24px;
+}
+
+.import-result-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.import-result-success .import-result-title {
+  color: #166534;
+}
+
+.import-result-error .import-result-title {
+  color: #991b1b;
+}
+
+.import-result-message {
+  font-size: 14px;
+}
+
+.import-result-success .import-result-message {
+  color: #15803d;
+}
+
+.import-result-error .import-result-message {
+  color: #7f1d1d;
+}
+
+.import-result-details {
+  margin-top: 16px;
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.import-result-details h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+.import-user-list {
+  display: grid;
+  gap: 8px;
+}
+
+.import-user-item {
+  font-size: 13px;
+  color: #64748b;
+  display: flex;
+  gap: 8px;
+}
+
+/* Score Colors */
+.score-excellent {
+  color: #22c55e;
+}
+
+.score-good {
+  color: #facc15;
+}
+
+.score-average {
+  color: #f97316;
+}
+
+.score-poor {
+  color: #ef4444;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .dashboard-secondary-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .innovation-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .table-actions {
+    flex-direction: column;
+  }
+  
+  .appraisal-actions {
+    flex-direction: column;
+  }
+  
+  .import-upload-area {
+    padding: 30px 15px;
+  }
+}
